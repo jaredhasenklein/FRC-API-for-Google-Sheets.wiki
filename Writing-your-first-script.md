@@ -82,4 +82,4 @@ Finally, it is time to save your work and execute the project!
 2. Click the Play icon to execute the script.
 3. If prompted, authorize the script using your Google Account.
 
-_Note: _the first time you authorize the script, you may need to execute it a second time for it to fully run.
+_Note:_ the first time you authorize the script, you may need to execute it a second time for it to fully run.
