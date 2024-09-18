@@ -1,4 +1,4 @@
-This tutorial will walk you through how to write the [ntermediate.gs](https://github.com/jaredhasenklein/FRC-API-for-Google-Sheets/blob/main/Intermediate.gs) script. The script pulls in multiple endpoints and uses Google Sheets formulas to provide per-team data.
+This tutorial will walk you through how to write the [intermediate.gs](https://github.com/jaredhasenklein/FRC-API-for-Google-Sheets/blob/main/Intermediate.gs) script. The script pulls in multiple endpoints and uses Google Sheets formulas to provide per-team data.
 
 # Preparing
 ## Determine your variables
