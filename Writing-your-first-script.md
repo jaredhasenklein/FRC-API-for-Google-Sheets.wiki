@@ -1,4 +1,4 @@
-This tutorial will walk you through how to write the [basics.gs](https://github.com/jaredhasenklein/FRC-API-for-Google-Sheets/blob/main/Basic.gs) script.
+This tutorial will walk you through how to write the [basics.gs](https://github.com/jaredhasenklein/FRC-API-for-Google-Sheets/blob/main/Basic.gs) script. The script allows you to choose an endpoint of your choice and pull the results into a spreadsheet.
 
 # Preparing
 ## Determine your endpoint
