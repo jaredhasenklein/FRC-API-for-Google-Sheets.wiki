@@ -35,4 +35,4 @@ An effective scouting program will collect data through multiple methods to make
 ## Additional reading
 * [Introduction to Scouting guide](https://www.firstinspires.org/sites/default/files/uploads/resource_library/frc/team-resources/frc_intro_scouting.pdf)
 * [Intermediate Scouting guide](https://www.firstinspires.org/sites/default/files/uploads/resource_library/frc/team-resources/frc_intermediate_scouting.pdf)
-[Official API Demo Tool](https://frc-cdn.firstinspires.org/developers/APIDemoTool.pdf)
+* [Official API Demo Tool](https://frc-cdn.firstinspires.org/developers/APIDemoTool.pdf)
